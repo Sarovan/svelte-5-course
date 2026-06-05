@@ -1,8 +1,9 @@
 <script>
-	let { name } = $props();
+	let { name, fakeName = 'Mo' } = $props();
 </script>
 
-<h1>Hello {name}</h1>
-
-<style>
-</style>
+<div>
+	<h1>
+		{name ? name : 'User'}'s Form
+	</h1>
+</div>
